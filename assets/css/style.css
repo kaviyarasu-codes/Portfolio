@@ -643,3 +643,13 @@ main { position: relative; z-index: 0 }
 .legal ul { list-style: disc; padding-left: 22px; display: grid; gap: 8px }
 .legal a, .footer-bottom p a, .form-privacy a { text-decoration: underline; text-underline-offset: 3px }
 .form-privacy { margin-top: 10px; font-size: .85rem; color: var(--muted); text-align: center }
+
+/* ── FAQ ───────────────────────────────────────────────── */
+.faq { display: grid; gap: 10px; max-width: 820px }
+.faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow-sm) }
+.faq-item > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 20px; font-weight: 600; color: var(--ink) }
+.faq-item > summary::-webkit-details-marker { display: none }
+.faq-item > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r) }
+.faq-item > summary .ph { flex-shrink: 0; color: var(--muted); transition: transform .25s var(--ease) }
+.faq-item[open] > summary .ph { transform: rotate(180deg) }
+.faq-item > p { padding: 0 20px 18px; font-size: .95rem }
