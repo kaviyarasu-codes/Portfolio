@@ -1,4 +1,4 @@
-# Kaviyarasu K
+# Kaviyarasu K (Kavi Codes)
 
 > Kaviyarasu K (Kavi) is a full-stack web and Android app developer based in Coimbatore, Tamil Nadu, India. He builds business websites, web applications and React Native Android apps, and sets up domains and hosting. He takes freelance work from clients in Coimbatore, Cuddalore, Neyveli and Pondicherry, and remote clients elsewhere in India and abroad.
 
@@ -23,3 +23,6 @@ Kavi works full-time as an App Developer at The Shine, Coimbatore. Products show
 - Use the [contact page](https://kaviyarasu-portfolio.pages.dev/contact) for project enquiries.
 - LinkedIn: https://www.linkedin.com/in/kaviyarasu-kanthavel/
 - GitHub: https://github.com/kaviyarasu-codes
+- YouTube (Kavi Codes, coding fixes in Tamil): https://www.youtube.com/@KaviCodes
+- Instagram: https://www.instagram.com/kavi_codes/
+- Digital store (guides and starter kits): https://kavimalar.gumroad.com/
