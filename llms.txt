@@ -1,6 +1,6 @@
 # Kaviyarasu K (Kavi Codes)
 
-> Kaviyarasu K (Kavi) is a full-stack web and Android app developer based in Coimbatore, Tamil Nadu, India. He builds business websites, web applications and React Native Android apps, and sets up domains and hosting. He takes freelance work from clients in Coimbatore, Cuddalore, Neyveli and Pondicherry, and remote clients elsewhere in India and abroad.
+> Kaviyarasu K (Kaviyarasu Kanthavel, Kavi, கவியரசு) is a full-stack web and Android app developer based in Coimbatore, Tamil Nadu, India. He builds business websites, web applications and React Native Android apps, and sets up domains and hosting. He takes freelance work from clients in Coimbatore, Cuddalore, Neyveli and Pondicherry, and remote clients elsewhere in India and abroad.
 
 Kavi works full-time as an App Developer at The Shine, Coimbatore. Products shown from that job (Agnisiragu, TicketsRaja, the GST billing platform, Event247) belong to The Shine; Kavi worked on them as a developer there. They are not his own products.
 
